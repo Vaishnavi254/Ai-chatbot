@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 90%;
+  max-width: 650px;
+  margin: 20px auto;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+
+.light {
+  background: #f4f6ff;
+  color: #111;
+}
+
+.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.dark .header {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.actions button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #1f41bb;
+  color: white;
+}
+.appname{
+  color: white;
+  -webkit-text-stroke: 0.5px black;
+}
+
+.chat {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.bubble {
+  max-width: 75%;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+
+.bubble.user {
+  background: #2563eb;
+  color: white;
+  align-self: flex-end;
+}
+
+.bubble.ai {
+  background: #e5e7eb;
+  color: #111;
+  align-self: flex-start;
+}
+
+
+.dark .bubble.ai {
+  background: #374151 ;
+  color: #f1f5f9 ;
+}
+
+
+small {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.inputBox {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.dark .inputBox {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.inputBox input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.inputBox button {
+  padding: 10px 15px;
+  background: #1f41bb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.typing {
+  font-style: italic;
+  opacity: 0.7;
+  padding-left: 5px;
+}
